@@ -1,11 +1,11 @@
 <div align="center">
-  <img src="https://play.pokemonshowdown.com/sprites/ani/gengar.gif" width="55" alt="Gengar">
-  
+  <img src="https://github.com/user-attachments/assets/7786fdcd-a975-4616-adae-dd2d10e39738" width="100" alt="Gengar">
+
   <a href="https://github.com/Chron">
     <img src="https://readme-typing-svg.herokuapp.com?font=VT323&size=50&pause=1000&color=7B62A3&center=true&vCenter=true&width=450&lines=CHRON;Python+%26+SQL;Data+Analysis;Ghost+%2F+Dark+Type" alt="Chron">
   </a>
   
-  <img src="https://play.pokemonshowdown.com/sprites/ani/darkrai.gif" width="60" alt="Darkrai">
+  <img src="https://github.com/user-attachments/assets/b28a5af1-b189-4697-aecc-d9863dea0ff3" width="100" alt="Darkrai">
   
   <br>
   <p><code>[ HABILIDADE: Insônia | TIPO: Fantasma / Noturno ]</code></p>
@@ -64,18 +64,50 @@
 <hr style="border: 0; border-top: 1px dashed #7B62A3; width: 60%; margin: 0 auto;">
 <br>
 
+<br>
+
 <div align="center">
-  <img src="https://play.pokemonshowdown.com/sprites/ani/haunter.gif" width="50" alt="Haunter">
+  <h2><b>🦇 PARTY ATUAL</b></h2>
+  
+  <img src="https://play.pokemonshowdown.com/sprites/ani/gengar.gif" width="55" title="Scripts Rápidos">
+  <img src="https://play.pokemonshowdown.com/sprites/ani/umbreon.gif" width="55" title="Bancos de Dados">
+  <img src="https://play.pokemonshowdown.com/sprites/ani/sableye.gif" width="55" title="Garimpo de Dados">
+  <img src="https://play.pokemonshowdown.com/sprites/ani/spiritomb.gif" width="55" title="Queries Complexas">
+  <img src="https://play.pokemonshowdown.com/sprites/ani/honchkrow.gif" width="65" title="Dashboards">
+  <img src="https://play.pokemonshowdown.com/sprites/ani/mimikyu.gif" width="55" title="Planilhas">
+  
+  <p><i>Passe o mouse por cima de cada um para ver a função na equipe.</i></p>
+</div>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+> "Ferramentas fortes. Ferramentas fracas. Essa é a percepção egoísta de muitas pessoas. Um profissional verdadeiramente habilidoso deve tentar resolver o problema com os dados que tem em mãos."
+> — *Karen (Elite dos Quatro)*
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/a532b965-8b42-4ecd-9717-aa758fe8a43a" width="170" alt="Haunter">
   <br><br>
 
   <p><code>[ SISTEMA: SESSÃO SALVA COM SUCESSO NAS SOMBRAS ]</code></p>
   <br>
 
-  <a href="mailto:seu-email@dominio.com" target="_blank">
+  <a href="petrotty.office@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Contatar_via_Email-1A1A1A?style=for-the-badge&logo=gmail&logoColor=7B62A3" alt="Email" />
   </a>
   
-  <a href="https://linkedin.com/in/seu-perfil" target="_blank">
+  <a href="https://www.linkedin.com/in/pedrooffice/" target="_blank">
     <img src="https://img.shields.io/badge/Acessar_LinkedIn-1A1A1A?style=for-the-badge&logo=linkedin&logoColor=7B62A3" alt="LinkedIn" />
   </a>
 
