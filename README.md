@@ -1,16 +1,84 @@
-## Hi there 👋
+<div align="center">
+  <img src="https://play.pokemonshowdown.com/sprites/ani/gengar.gif" width="55" alt="Gengar">
+  
+  <a href="https://github.com/Chron">
+    <img src="https://readme-typing-svg.herokuapp.com?font=VT323&size=50&pause=1000&color=7B62A3&center=true&vCenter=true&width=450&lines=CHRON;Python+%26+SQL;Data+Analysis;Ghost+%2F+Dark+Type" alt="Chron">
+  </a>
+  
+  <img src="https://play.pokemonshowdown.com/sprites/ani/darkrai.gif" width="60" alt="Darkrai">
+  
+  <br>
+  <p><code>[ HABILIDADE: Insônia | TIPO: Fantasma / Noturno ]</code></p>
+  <br>
+</div>
+<br>
 
-<!--
-**ChronoPe/ChronoPe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
+  <h2><b>📖 POKÉDEX TÉCNICA // MOVESET</b></h2>
+  <img src="https://play.pokemonshowdown.com/sprites/ani/rotom.gif" width="40" alt="Rotom">
+  <br><br>
+</div>
 
-Here are some ideas to get you started:
+<table align="center" width="100%">
+  <tr>
+    <td align="center" width="30%">
+      <img src="https://img.shields.io/badge/Python-1A1A1A?style=for-the-badge&logo=python&logoColor=7B62A3" alt="Python" /><br>
+      <sub><b>[ Tipo: 👻 Fantasma ]</b></sub>
+    </td>
+    <td width="70%">
+      <b>Efeito na Análise:</b> Manipulação ágil pelo <i>backend</i>. Usado para limpeza de dados, automação de processos e scripts de extração.
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://img.shields.io/badge/SQL-1A1A1A?style=for-the-badge&logo=sqlite&logoColor=7B62A3" alt="SQL" /><br>
+      <sub><b>[ Tipo: 🌑 Noturno ]</b></sub>
+    </td>
+    <td>
+      <b>Efeito na Análise:</b> Visão profunda do banco de dados. Foco em modelagem estruturada, construção de <i>queries</i> complexas e investigação de informações.
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Power_BI-1A1A1A?style=for-the-badge&logo=powerbi&logoColor=7B62A3" alt="Power BI" /><br>
+      <sub><b>[ Tipo: 🔮 Psíquico ]</b></sub>
+    </td>
+    <td>
+      <b>Efeito na Análise:</b> Clarividência de métricas. Converte grandes volumes de dados brutos em <i>dashboards</i> interativos e visuais de negócios.
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Excel-1A1A1A?style=for-the-badge&logo=microsoftexcel&logoColor=7B62A3" alt="Excel" /><br>
+      <sub><b>[ Tipo: 🟢 Normal ]</b></sub>
+    </td>
+    <td>
+      <b>Efeito na Análise:</b> Consistência e versatilidade. O movimento clássico para cruzamento rápido em tabelas dinâmicas e modelagem relacional inicial.
+    </td>
+  </tr>
+</table>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br>
+
+<br>
+<hr style="border: 0; border-top: 1px dashed #7B62A3; width: 60%; margin: 0 auto;">
+<br>
+
+<div align="center">
+  <img src="https://play.pokemonshowdown.com/sprites/ani/haunter.gif" width="50" alt="Haunter">
+  <br><br>
+
+  <p><code>[ SISTEMA: SESSÃO SALVA COM SUCESSO NAS SOMBRAS ]</code></p>
+  <br>
+
+  <a href="mailto:seu-email@dominio.com" target="_blank">
+    <img src="https://img.shields.io/badge/Contatar_via_Email-1A1A1A?style=for-the-badge&logo=gmail&logoColor=7B62A3" alt="Email" />
+  </a>
+  
+  <a href="https://linkedin.com/in/seu-perfil" target="_blank">
+    <img src="https://img.shields.io/badge/Acessar_LinkedIn-1A1A1A?style=for-the-badge&logo=linkedin&logoColor=7B62A3" alt="LinkedIn" />
+  </a>
+
+  <br><br>
+  <sub><i>"Até a próxima consulta... Não olhe para trás." 🔮</i></sub>
+</div>
