@@ -30,7 +30,7 @@ Atualmente curso **Análise e Desenvolvimento de Sistemas**, com foco em dados, 
 | **Dashboard de Vendas** | Faturamento, peso e positivação por vendedor, equipe e supervisor para reuniões mensais | HTML · JavaScript · Gráficos |
 | **Painel de Acompanhamento de Clientes** | Registro de análises por cliente com lembretes de verificação periódica | HTML · JavaScript · Notion |
 
-> 💡 **Como eu construo:** desenvolvo esses projetos com apoio de assistentes de IA. Eu identifico o problema no dia a dia, defino as regras de negócio, testo e valido os resultados; a IA me ajuda a acelerar a escrita do código e a aprender no processo. Todos seguem em evolução — estou sempre buscando melhorias e novas formas de automatizar.
+> 💡 **Como eu construo:** utilizo assistentes de IA no desenvolvimento desses projetos. Por isso, invisto em estudar as ferramentas, a lógica dos algoritmos e os diferentes softwares envolvidos — assim consigo especificar com exatidão o que preciso e validar se o resultado está correto. Todos seguem em evolução, e estou sempre em busca de melhorias.
 
 ### Ferramentas
 
