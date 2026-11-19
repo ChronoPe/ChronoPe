@@ -19,7 +19,7 @@
 
 Analista de Crédito com quase 4 anos de experiência no setor de distribuição de alimentos, atuando em análise de crédito, gestão de risco e relacionamento com parceiros e fornecedores. Uso dados e programação para transformar processos manuais em ferramentas rápidas, visuais e confiáveis.
 
-Atualmente curso **Análise e Desenvolvimento de Sistemas**, com foco em dados, desenvolvimento web e IA aplicada.
+Atualmente curso **Análise e Desenvolvimento de Sistemas**, com foco em dados, desenvolvimento web e uso prático de IA para resolver problemas reais de negócio.
 
 ### Projetos em destaque
 
@@ -29,7 +29,8 @@ Atualmente curso **Análise e Desenvolvimento de Sistemas**, com foco em dados, 
 | **Automação de Envio de Documentos** | Associa boletos e notas fiscais aos clientes e envia por e-mail em lote — processo de ~2h reduzido para ~15 min | Python · pandas · SMTP |
 | **Dashboard de Vendas** | Faturamento, peso e positivação por vendedor, equipe e supervisor para reuniões mensais | HTML · JavaScript · Gráficos |
 | **Painel de Acompanhamento de Clientes** | Registro de análises por cliente com lembretes de verificação periódica | HTML · JavaScript · Notion |
-| **Tutor de Inglês com IA** | Agente que ensina inglês para vários níveis usando exemplos de filmes, séries, animes e jogos | IA generativa · Prompt engineering |
+
+> 💡 **Como eu construo:** desenvolvo esses projetos com apoio de assistentes de IA. Eu identifico o problema no dia a dia, defino as regras de negócio, testo e valido os resultados; a IA me ajuda a acelerar a escrita do código e a aprender no processo. Todos seguem em evolução — estou sempre buscando melhorias e novas formas de automatizar.
 
 ### Ferramentas
 
